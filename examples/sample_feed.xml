@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Sample Engineering Feed</title>
+    <link>https://example.com</link>
+    <description>Offline sample items for SignalHarbor</description>
+    <item>
+      <title>Python performance work cuts API latency in half</title>
+      <link>https://example.com/python-performance</link>
+      <description>Profiling found the hot path in serialization. The team shares benchmark numbers, the architecture change, and the testing plan that kept the rollout safe.</description>
+      <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Open source database adds vector search for AI apps</title>
+      <link>https://example.com/vector-search</link>
+      <description>The release brings embeddings next to your tables, with benchmarks against dedicated stores and honest notes on scaling limits.</description>
+      <pubDate>Sat, 26 Dec 2026 06:30:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

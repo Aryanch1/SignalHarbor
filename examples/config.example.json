@@ -1,0 +1,62 @@
+{
+    "custom_profiles": [
+        {
+            "guidance": "Only signals a job seeker can act on this week.",
+            "keywords": {
+                "engineer": 0.8,
+                "hiring": 1.2,
+                "layoffs": 0.7,
+                "remote": 0.9
+            },
+            "label": "Job Hunt Signals",
+            "name": "job_hunt",
+            "sections": [
+                "What changed",
+                "What it means for your search"
+            ],
+            "threshold": 3.6
+        }
+    ],
+    "digest": {
+        "category_quotas": {
+            "engineering": 8,
+            "tech": 10
+        },
+        "max_items": 18,
+        "profile_limit": 7
+    },
+    "interests": [
+        "agents",
+        "open source",
+        "python",
+        "startups"
+    ],
+    "profiles": [
+        "tech_news",
+        "engineering",
+        "creator",
+        "research"
+    ],
+    "sources": [
+        {
+            "category": "tech",
+            "limit": 40,
+            "name": "Hacker News",
+            "type": "hn"
+        },
+        {
+            "category": "tech",
+            "limit": 20,
+            "name": "Hacker News AI",
+            "query": "AI agents",
+            "type": "hn"
+        },
+        {
+            "category": "engineering",
+            "name": "Sample Feed",
+            "path": "sample_feed.xml",
+            "type": "file"
+        }
+    ],
+    "title": "My Morning Briefing"
+}
