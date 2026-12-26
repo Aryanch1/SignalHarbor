@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "signalharbor"
+version = "1.0.0"
+description = "Your personal news radar that collects scores deduplicates and balances daily briefings from feeds you choose"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Aryanmouli Cherupalli" }]
+keywords = ["news", "rss", "briefing", "radar", "agents"]
+
+[project.scripts]
+signalharbor = "signalharbor.cli:main"
+
+[tool.setuptools]
+packages = ["signalharbor"]
